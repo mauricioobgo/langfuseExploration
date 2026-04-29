@@ -1,0 +1,24 @@
+[project]
+name = "llm-eval-service"
+version = "0.1.0"
+description = "Centralised offline LLM-as-judge evaluation service with Langfuse"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.115.0",
+    "langfuse>=2.60.0",
+    "google-genai>=1.0.0",
+    "google-adk>=1.0.0",
+    "openai>=1.75.0",
+    "pydantic>=2.11.0",
+    "pydantic-settings>=2.7.0",
+    "apscheduler>=3.10,<4",
+    "httpx>=0.28.0",
+    "sqlmodel>=0.0.21",
+    "sqlalchemy[asyncio]>=2.0.0",
+    "asyncpg>=0.30.0",
+]
+
+[tool.uv]
+# Dev commands — run via: uv run fastapi dev main.py --port 8000
+# Or use the Makefile shortcuts: make eval-service / make news-app / make ingest
